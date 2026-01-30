@@ -1,0 +1,12 @@
+{
+  "name": "sluice-api",
+  "main": "src/index.js",
+  "compatibility_date": "2024-12-01",
+  "account_id": "2ffa24e133e655d073e0eaa9159852a4",
+  "kv_namespaces": [
+    {
+      "binding": "SLUICE_LINKS",
+      "id": "684df48d3516484d9a361b25ff3c7628"
+    }
+  ]
+}
